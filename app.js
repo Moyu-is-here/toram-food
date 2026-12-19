@@ -6,8 +6,9 @@ const i18n = {
     updated:'表格最後更新', search:'搜尋類別、縮寫或地址', onlyFridge:'只看冰箱常駐', onlyMax:'只看滿級', hideRare:'隱藏不常煮',
     fridge:'冰箱常駐', low:'非滿級', rare:'不常煮', copy:'點地址複製', report:'回報', copied:'已複製', copyFail:'複製失敗，請手動複製',
     count:'筆地址', empty:'找不到符合條件的地址', reset:'清除搜尋與篩選', failed:'資料載入失敗，請重新整理頁面。',
-    source:'資料來源', team:'維護人員', remove:'地址主人想移除這個地址？請聯絡：', credits:'地址收集自玩家分享，感謝：', madeBy:'製作：',
-    legal:'本站為玩家自製的非官方工具，與 ASOBIMO, Inc. 無關，未經官方授權或背書。《托蘭異世錄 Toram Online》及相關名稱、商標與遊戲內容的權利皆屬於 ASOBIMO, Inc.。本站不使用任何遊戲圖片或素材；料理地址為玩家公開分享的資訊，僅供參考，不保證正確或持續有效。本站免費、不營利。若權利人認為內容有任何不妥，請透過上方聯絡方式告知，我們會盡快處理。',
+    source:'完整表格：', team:'維護人員', remove:'地址主人想移除這個地址？請聯絡：', credits:'資料來源(Credits)：', madeBy:'製作：', sheetName:'托蘭異世錄 料理地址表 Food Buff（Google 試算表）',
+    legal1:'本站為玩家自製的非營利工具，未使用任何遊戲相關資源，《托蘭異世錄》相關版權皆屬於 Asobimo 所有。',
+    legal2:'料理地址為玩家公開分享的資訊，可能已過時或不正確，如有問題請透過網站上的回報功能回報。',
     new:'回報新地址', heading:'料理地址回報', close:'關閉', type:'回報類型', add:'新增地址', invalid:'地址失效', level:'等級變動',
     category:'類別', address:'地址', lv:'等級', current:'目前等級', note:'備註', required:'必填', optional:'選填',
     reason:'已被封、找不到住址、屋主已搬家…', hint:'最多 200 字，不可含網址', reporter:'回報者（選填）', anon:'匿名', send:'送出',
@@ -19,8 +20,9 @@ const i18n = {
     updated:'Last updated', search:'Search by buff, abbreviation or address', onlyFridge:'Fridge only', onlyMax:'Max level only', hideRare:'Hide rarely cooked',
     fridge:'Always in fridge', low:'Below max', rare:'Rarely cooked', copy:'Tap address to copy', report:'Report', copied:'Copied', copyFail:'Copy failed. Please copy manually.',
     count:'addresses', empty:'No matching addresses', reset:'Clear search and filters', failed:'Could not load data. Please refresh.',
-    source:'Source', team:'Maintainers', remove:'Own an address and want it removed? Contact', credits:'Addresses are shared by players. Thanks to:', madeBy:'Made by',
-    legal:'This is an unofficial, fan-made tool and is not affiliated with, endorsed by, or sponsored by ASOBIMO, Inc. Toram Online and all related names, trademarks and game content are the property of ASOBIMO, Inc. This site uses no game images or assets. Food addresses are publicly shared by players and provided for reference only, with no guarantee of accuracy or availability. This site is free and non-commercial. If you are a rights holder and have any concerns, please contact us using the details above and we will respond promptly.',
+    source:'Full table:', team:'Maintainers', remove:'Own an address and want it removed? Contact', credits:'Credits:', madeBy:'Made by', sheetName:'Toram Food Buff Addresses (Google Sheets)',
+    legal1:'This is a non-profit tool made by players. It uses no game assets, and all Toram Online copyrights belong to Asobimo.',
+    legal2:'Food addresses are shared publicly by players and may be outdated or incorrect. If you find a problem, please use the report button on this site.',
     new:'Report new address', heading:'Report an address', close:'Close', type:'Report type', add:'New address', invalid:'Invalid address', level:'Level change',
     category:'Buff', address:'Address', lv:'Level', current:'Current level', note:'Notes', required:'Required', optional:'Optional',
     reason:'Blocked, address not found, owner moved…', hint:'Up to 200 characters, no URLs', reporter:'Reporter (optional)', anon:'Anonymous', send:'Submit',
@@ -32,8 +34,9 @@ const i18n = {
     updated:'最終更新日', search:'カテゴリ・略称・住所で検索', onlyFridge:'冷蔵庫常備のみ', onlyMax:'最大レベルのみ', hideRare:'低頻度を非表示',
     fridge:'冷蔵庫常備', low:'最大レベル未満', rare:'低頻度', copy:'住所を押してコピー', report:'報告', copied:'コピーしました', copyFail:'コピーできませんでした。手動でコピーしてください。',
     count:'件の住所', empty:'該当する住所がありません', reset:'検索と絞り込みを解除', failed:'読み込みに失敗しました。再読み込みしてください。',
-    source:'データ元', team:'管理者', remove:'ご自身の住所の削除をご希望の方は、こちらまでご連絡ください。', credits:'住所はプレイヤーの共有によるものです。協力：', madeBy:'制作：',
-    legal:'本サイトはプレイヤーが制作した非公式ツールであり、株式会社アソビモとは一切関係がなく、公式の許諾・承認を受けたものではありません。『トーラムオンライン』および関連する名称・商標・ゲーム内容の権利は株式会社アソビモに帰属します。本サイトではゲーム画像や素材を使用していません。料理住所はプレイヤーが公開・共有した情報で、参考用であり、正確性や継続性は保証しません。本サイトは無料・非営利です。権利者の方で問題がございましたら、上記の連絡先までお知らせください。速やかに対応いたします。',
+    source:'元の表：', team:'管理者', remove:'ご自身の住所の削除をご希望の方は、こちらまでご連絡ください。', credits:'データ元（Credits）：', madeBy:'制作：', sheetName:'トーラム 料理住所表 Food Buff（Google スプレッドシート）',
+    legal1:'本サイトはプレイヤーが制作した非営利ツールで、ゲーム関連の素材は使用していません。『トーラムオンライン』に関する著作権はすべてアソビモに帰属します。',
+    legal2:'料理住所はプレイヤーが公開・共有した情報のため、古い・誤っている場合があります。お気づきの点はサイトの報告機能からお知らせください。',
     new:'新規住所を報告', heading:'料理住所の報告', close:'閉じる', type:'報告の種類', add:'住所の追加', invalid:'無効な住所', level:'レベル変更',
     category:'カテゴリ', address:'住所', lv:'レベル', current:'現在のレベル', note:'備考', required:'必須', optional:'任意',
     reason:'ブロックされた、住所が見つからない、引っ越したなど', hint:'200文字以内、URL不可', reporter:'報告者（任意）', anon:'匿名', send:'送信',
@@ -311,7 +314,7 @@ fetch('data/food.json')
   .then(data => {
     const time = document.querySelector('time');
     time.dateTime = time.textContent = data.updated;
-    $('source').href = $('source').textContent = data.sheet_url;
+    $('source').href = data.sheet_url;
     $('team').textContent = data.maintainers;
     categories = data.categories;
     render();

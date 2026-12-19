@@ -107,4 +107,6 @@ dialog small { font-weight:400; color:var(--muted) }
   .flag { width:36px }
 }
 
-footer .legal { margin:10px 0; padding:10px 12px; border-radius:10px; background:var(--edge); line-height:1.7; font-size:.8rem }
+footer .credits { line-height:1.7; margin:6px 0 }
+footer .legal { margin:10px 0; line-height:1.7; font-size:.84rem }
+footer .legal p { margin:0 }

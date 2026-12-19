@@ -37,8 +37,9 @@
 規則程式在 `worker/src/validate.js`。
 
 ## 版權聲明
-本站為玩家自製的非官方工具，與 ASOBIMO, Inc. 無關，未經官方授權或背書。《托蘭異世錄 Toram Online》及相關名稱、商標與遊戲內容的權利皆屬於 ASOBIMO, Inc.。
-本站不使用任何遊戲圖片或素材；料理地址為玩家公開分享的資訊（感謝 Toram Xensei Discord server、X「トーラム料理番地案内所」、らんなび 料理檢索），僅供參考，不保證正確或持續有效。本站免費、不營利。
-若權利人認為內容有任何不妥，請聯絡：Discord moyu_is_here／QQ 1580374723／X @Moyu_Toram，我們會盡快處理。
+- 本站為玩家自製的非營利工具，未使用任何遊戲相關資源，《托蘭異世錄》相關版權皆屬於 Asobimo 所有。
+- 料理地址為玩家公開分享的資訊，可能已過時或不正確，如有問題請透過網站上的回報功能回報。
+
+資料來源(Credits)：Toram Xensei discord server／X：トーラム料理番地案内所 (Toram food addr.)／[らんなび　料理檢索](https://maigodiary.info/kitchen/)／X (Twitter)
 
 製作：剎那 SETSUNA
