@@ -106,3 +106,5 @@ dialog small { font-weight:400; color:var(--muted) }
   .number { font-size:1.08rem }
   .flag { width:36px }
 }
+
+footer .legal { margin:10px 0; padding:10px 12px; border-radius:10px; background:var(--edge); line-height:1.7; font-size:.8rem }
