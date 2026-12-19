@@ -1,0 +1,1589 @@
+{
+ "updated": "2026-12-19",
+ "generated_at": "2026-12-19T05:12:57Z",
+ "sheet_url": "https://docs.google.com/spreadsheets/d/19PP5EDQCUEXAHGPn_VQEm0bJ1xDj_F5_RUQwy0xBd_o/edit",
+ "maintainers": "剎那SETSUNA、xox、日式醬油",
+ "categories": [
+  {
+   "zh": "暴擊率",
+   "abbr": "CR",
+   "en": "Critical Rate",
+   "color": "#4A86E8",
+   "element": false,
+   "addresses": [
+    {
+     "addr": "3041222",
+     "lv": 10,
+     "fridge": true,
+     "rare": false
+    },
+    {
+     "addr": "3040003",
+     "lv": 10,
+     "fridge": true,
+     "rare": false
+    },
+    {
+     "addr": "1100000",
+     "lv": 10,
+     "fridge": true,
+     "rare": false
+    },
+    {
+     "addr": "1181140",
+     "lv": 10,
+     "fridge": true,
+     "rare": false
+    },
+    {
+     "addr": "1037777",
+     "lv": 10,
+     "fridge": true,
+     "rare": false
+    },
+    {
+     "addr": "2269030",
+     "lv": 10,
+     "fridge": true,
+     "rare": false
+    },
+    {
+     "addr": "5010118",
+     "lv": 10,
+     "fridge": true,
+     "rare": false
+    },
+    {
+     "addr": "5010130",
+     "lv": 10,
+     "fridge": true,
+     "rare": false
+    },
+    {
+     "addr": "1220709",
+     "lv": 10,
+     "fridge": true,
+     "rare": false
+    },
+    {
+     "addr": "6010507",
+     "lv": 10,
+     "fridge": true,
+     "rare": false
+    },
+    {
+     "addr": "8077777",
+     "lv": 10,
+     "fridge": true,
+     "rare": false
+    },
+    {
+     "addr": "1012911",
+     "lv": 10,
+     "fridge": true,
+     "rare": false
+    },
+    {
+     "addr": "7010001",
+     "lv": 10,
+     "fridge": true,
+     "rare": false
+    },
+    {
+     "addr": "7162029",
+     "lv": 10,
+     "fridge": false,
+     "rare": false
+    },
+    {
+     "addr": "4011103",
+     "lv": 10,
+     "fridge": false,
+     "rare": false
+    },
+    {
+     "addr": "1117414",
+     "lv": 10,
+     "fridge": false,
+     "rare": false
+    },
+    {
+     "addr": "7029999",
+     "lv": 10,
+     "fridge": false,
+     "rare": false
+    },
+    {
+     "addr": "1010403",
+     "lv": 10,
+     "fridge": false,
+     "rare": false
+    },
+    {
+     "addr": "3149696",
+     "lv": 10,
+     "fridge": false,
+     "rare": false
+    }
+   ]
+  },
+  {
+   "zh": "攻擊MP回復",
+   "abbr": "AMPR",
+   "en": "Attack MP Recovery",
+   "color": "#4A86E8",
+   "element": false,
+   "addresses": [
+    {
+     "addr": "9010000",
+     "lv": 10,
+     "fridge": true,
+     "rare": false
+    },
+    {
+     "addr": "4083005",
+     "lv": 10,
+     "fridge": true,
+     "rare": false
+    },
+    {
+     "addr": "5236969",
+     "lv": 10,
+     "fridge": true,
+     "rare": false
+    },
+    {
+     "addr": "3010206",
+     "lv": 10,
+     "fridge": true,
+     "rare": false
+    },
+    {
+     "addr": "9070907",
+     "lv": 10,
+     "fridge": true,
+     "rare": false
+    },
+    {
+     "addr": "1010058",
+     "lv": 10,
+     "fridge": true,
+     "rare": false
+    },
+    {
+     "addr": "1022900",
+     "lv": 10,
+     "fridge": true,
+     "rare": false
+    },
+    {
+     "addr": "4261111",
+     "lv": 10,
+     "fridge": true,
+     "rare": false
+    },
+    {
+     "addr": "1234561",
+     "lv": 10,
+     "fridge": true,
+     "rare": false
+    },
+    {
+     "addr": "1019696",
+     "lv": 10,
+     "fridge": true,
+     "rare": false
+    },
+    {
+     "addr": "5010238",
+     "lv": 10,
+     "fridge": true,
+     "rare": false
+    },
+    {
+     "addr": "5010031",
+     "lv": 10,
+     "fridge": true,
+     "rare": false
+    },
+    {
+     "addr": "7123456",
+     "lv": 10,
+     "fridge": true,
+     "rare": false
+    },
+    {
+     "addr": "5010778",
+     "lv": 10,
+     "fridge": false,
+     "rare": false
+    },
+    {
+     "addr": "5010312",
+     "lv": 10,
+     "fridge": false,
+     "rare": false
+    },
+    {
+     "addr": "3040003",
+     "lv": 10,
+     "fridge": false,
+     "rare": false
+    },
+    {
+     "addr": "8077777",
+     "lv": 10,
+     "fridge": false,
+     "rare": false
+    },
+    {
+     "addr": "2020909",
+     "lv": 10,
+     "fridge": false,
+     "rare": false
+    }
+   ]
+  },
+  {
+   "zh": "MP上限",
+   "abbr": "MAX MP",
+   "en": "Max MP",
+   "color": "#4A86E8",
+   "element": false,
+   "addresses": [
+    {
+     "addr": "1032222",
+     "lv": 10,
+     "fridge": true,
+     "rare": false
+    },
+    {
+     "addr": "1240000",
+     "lv": 10,
+     "fridge": true,
+     "rare": false
+    },
+    {
+     "addr": "1091111",
+     "lv": 10,
+     "fridge": true,
+     "rare": false
+    },
+    {
+     "addr": "3040002",
+     "lv": 10,
+     "fridge": true,
+     "rare": false
+    },
+    {
+     "addr": "5010269",
+     "lv": 10,
+     "fridge": true,
+     "rare": false
+    },
+    {
+     "addr": "6053838",
+     "lv": 10,
+     "fridge": true,
+     "rare": false
+    },
+    {
+     "addr": "2011234",
+     "lv": 10,
+     "fridge": true,
+     "rare": false
+    },
+    {
+     "addr": "4010173",
+     "lv": 10,
+     "fridge": true,
+     "rare": false
+    },
+    {
+     "addr": "9090903",
+     "lv": 10,
+     "fridge": true,
+     "rare": false
+    },
+    {
+     "addr": "1014126",
+     "lv": 10,
+     "fridge": true,
+     "rare": false
+    },
+    {
+     "addr": "2020101",
+     "lv": 10,
+     "fridge": false,
+     "rare": false
+    },
+    {
+     "addr": "2020345",
+     "lv": 10,
+     "fridge": false,
+     "rare": false
+    },
+    {
+     "addr": "1029702",
+     "lv": 10,
+     "fridge": false,
+     "rare": false
+    },
+    {
+     "addr": "2260000",
+     "lv": 10,
+     "fridge": false,
+     "rare": false
+    },
+    {
+     "addr": "6066666",
+     "lv": 10,
+     "fridge": false,
+     "rare": false
+    }
+   ]
+  },
+  {
+   "zh": "武器ATK",
+   "abbr": "WEAPON ATK",
+   "en": "Weapon ATK",
+   "color": "#4A86E8",
+   "element": false,
+   "addresses": [
+    {
+     "addr": "7123456",
+     "lv": 10,
+     "fridge": true,
+     "rare": false
+    },
+    {
+     "addr": "1101111",
+     "lv": 10,
+     "fridge": true,
+     "rare": false
+    },
+    {
+     "addr": "5010172",
+     "lv": 10,
+     "fridge": true,
+     "rare": false
+    },
+    {
+     "addr": "7261009",
+     "lv": 10,
+     "fridge": true,
+     "rare": false
+    },
+    {
+     "addr": "1177013",
+     "lv": 10,
+     "fridge": true,
+     "rare": false
+    },
+    {
+     "addr": "1025317",
+     "lv": 10,
+     "fridge": false,
+     "rare": false
+    },
+    {
+     "addr": "1110025",
+     "lv": 10,
+     "fridge": false,
+     "rare": false
+    },
+    {
+     "addr": "6020623",
+     "lv": 10,
+     "fridge": false,
+     "rare": false
+    },
+    {
+     "addr": "2020404",
+     "lv": 10,
+     "fridge": false,
+     "rare": false
+    },
+    {
+     "addr": "3160777",
+     "lv": 10,
+     "fridge": false,
+     "rare": false
+    },
+    {
+     "addr": "2070001",
+     "lv": 10,
+     "fridge": false,
+     "rare": false
+    },
+    {
+     "addr": "5010777",
+     "lv": 10,
+     "fridge": false,
+     "rare": false
+    },
+    {
+     "addr": "6100000",
+     "lv": 10,
+     "fridge": false,
+     "rare": false
+    }
+   ]
+  },
+  {
+   "zh": "減仇",
+   "abbr": "AGGRO-",
+   "en": "Aggro -",
+   "color": "#4A86E8",
+   "element": false,
+   "addresses": [
+    {
+     "addr": "1010147",
+     "lv": 10,
+     "fridge": true,
+     "rare": false
+    },
+    {
+     "addr": "1011260",
+     "lv": 10,
+     "fridge": true,
+     "rare": false
+    },
+    {
+     "addr": "3190038",
+     "lv": 10,
+     "fridge": true,
+     "rare": false
+    },
+    {
+     "addr": "1011174",
+     "lv": 10,
+     "fridge": true,
+     "rare": false
+    },
+    {
+     "addr": "6213303",
+     "lv": 10,
+     "fridge": true,
+     "rare": false
+    },
+    {
+     "addr": "1010261",
+     "lv": 10,
+     "fridge": true,
+     "rare": false
+    },
+    {
+     "addr": "1024404",
+     "lv": 10,
+     "fridge": true,
+     "rare": false
+    },
+    {
+     "addr": "5150515",
+     "lv": 10,
+     "fridge": false,
+     "rare": false
+    }
+   ]
+  },
+  {
+   "zh": "增仇",
+   "abbr": "AGGRO+",
+   "en": "Aggro +",
+   "color": "#6AA84F",
+   "element": false,
+   "addresses": [
+    {
+     "addr": "3040005",
+     "lv": 10,
+     "fridge": true,
+     "rare": false
+    },
+    {
+     "addr": "1012911",
+     "lv": 10,
+     "fridge": true,
+     "rare": false
+    },
+    {
+     "addr": "1011340",
+     "lv": 10,
+     "fridge": true,
+     "rare": false
+    },
+    {
+     "addr": "1111208",
+     "lv": 10,
+     "fridge": true,
+     "rare": false
+    },
+    {
+     "addr": "2020606",
+     "lv": 10,
+     "fridge": false,
+     "rare": false
+    },
+    {
+     "addr": "4030777",
+     "lv": 10,
+     "fridge": false,
+     "rare": false
+    },
+    {
+     "addr": "5010126",
+     "lv": 9,
+     "fridge": false,
+     "rare": false
+    }
+   ]
+  },
+  {
+   "zh": "HP上限",
+   "abbr": "MAX HP",
+   "en": "Max HP",
+   "color": "#6AA84F",
+   "element": false,
+   "addresses": [
+    {
+     "addr": "3040005",
+     "lv": 10,
+     "fridge": true,
+     "rare": false
+    },
+    {
+     "addr": "4262222",
+     "lv": 10,
+     "fridge": true,
+     "rare": false
+    },
+    {
+     "addr": "8139999",
+     "lv": 10,
+     "fridge": true,
+     "rare": false
+    },
+    {
+     "addr": "1261515",
+     "lv": 10,
+     "fridge": true,
+     "rare": false
+    },
+    {
+     "addr": "54154629",
+     "lv": 10,
+     "fridge": true,
+     "rare": false
+    },
+    {
+     "addr": "1019226",
+     "lv": 10,
+     "fridge": true,
+     "rare": false
+    },
+    {
+     "addr": "1101111",
+     "lv": 10,
+     "fridge": false,
+     "rare": false
+    },
+    {
+     "addr": "9010010",
+     "lv": 10,
+     "fridge": false,
+     "rare": false
+    }
+   ]
+  },
+  {
+   "zh": "物理抗性",
+   "abbr": "PR",
+   "en": "Physical Resistance",
+   "color": "#6AA84F",
+   "element": false,
+   "addresses": [
+    {
+     "addr": "1020001",
+     "lv": 10,
+     "fridge": true,
+     "rare": false
+    },
+    {
+     "addr": "51070777",
+     "lv": 10,
+     "fridge": true,
+     "rare": false
+    },
+    {
+     "addr": "1100000",
+     "lv": 10,
+     "fridge": true,
+     "rare": false
+    },
+    {
+     "addr": "1010831",
+     "lv": 10,
+     "fridge": true,
+     "rare": false
+    },
+    {
+     "addr": "4010051",
+     "lv": 10,
+     "fridge": true,
+     "rare": false
+    },
+    {
+     "addr": "9090907",
+     "lv": 10,
+     "fridge": true,
+     "rare": false
+    },
+    {
+     "addr": "3040002",
+     "lv": 10,
+     "fridge": true,
+     "rare": false
+    },
+    {
+     "addr": "6010701",
+     "lv": 10,
+     "fridge": false,
+     "rare": false
+    },
+    {
+     "addr": "1030777",
+     "lv": 10,
+     "fridge": false,
+     "rare": false
+    },
+    {
+     "addr": "1010492",
+     "lv": 10,
+     "fridge": false,
+     "rare": false
+    },
+    {
+     "addr": "1060417",
+     "lv": 10,
+     "fridge": false,
+     "rare": false
+    },
+    {
+     "addr": "7010014",
+     "lv": 10,
+     "fridge": false,
+     "rare": false
+    }
+   ]
+  },
+  {
+   "zh": "魔法抗性",
+   "abbr": "MR",
+   "en": "Magic Resistance",
+   "color": "#6AA84F",
+   "element": false,
+   "addresses": [
+    {
+     "addr": "7190000",
+     "lv": 10,
+     "fridge": true,
+     "rare": false
+    },
+    {
+     "addr": "2020505",
+     "lv": 10,
+     "fridge": true,
+     "rare": false
+    },
+    {
+     "addr": "4160777",
+     "lv": 10,
+     "fridge": true,
+     "rare": false
+    },
+    {
+     "addr": "1010298",
+     "lv": 10,
+     "fridge": true,
+     "rare": false
+    },
+    {
+     "addr": "6190007",
+     "lv": 10,
+     "fridge": false,
+     "rare": false
+    },
+    {
+     "addr": "6213303",
+     "lv": 10,
+     "fridge": false,
+     "rare": false
+    },
+    {
+     "addr": "2210000",
+     "lv": 10,
+     "fridge": false,
+     "rare": false
+    },
+    {
+     "addr": "5010637",
+     "lv": 10,
+     "fridge": false,
+     "rare": false
+    },
+    {
+     "addr": "7010016",
+     "lv": 10,
+     "fridge": false,
+     "rare": false
+    },
+    {
+     "addr": "1020506",
+     "lv": 10,
+     "fridge": false,
+     "rare": true
+    }
+   ]
+  },
+  {
+   "zh": "STR",
+   "abbr": "STR",
+   "en": "STR",
+   "color": "#FF0000",
+   "element": false,
+   "addresses": [
+    {
+     "addr": "4016699",
+     "lv": 10,
+     "fridge": true,
+     "rare": false
+    },
+    {
+     "addr": "1150001",
+     "lv": 10,
+     "fridge": true,
+     "rare": false
+    },
+    {
+     "addr": "1110033",
+     "lv": 10,
+     "fridge": true,
+     "rare": false
+    },
+    {
+     "addr": "1110007",
+     "lv": 10,
+     "fridge": true,
+     "rare": false
+    },
+    {
+     "addr": "53015426",
+     "lv": 10,
+     "fridge": true,
+     "rare": false
+    },
+    {
+     "addr": "4250000",
+     "lv": 10,
+     "fridge": false,
+     "rare": false
+    },
+    {
+     "addr": "1011069",
+     "lv": 10,
+     "fridge": false,
+     "rare": false
+    },
+    {
+     "addr": "2020303",
+     "lv": 10,
+     "fridge": false,
+     "rare": false
+    }
+   ]
+  },
+  {
+   "zh": "INT",
+   "abbr": "INT",
+   "en": "INT",
+   "color": "#FF0000",
+   "element": false,
+   "addresses": [
+    {
+     "addr": "6010701",
+     "lv": 10,
+     "fridge": true,
+     "rare": false
+    },
+    {
+     "addr": "1190020",
+     "lv": 10,
+     "fridge": true,
+     "rare": false
+    },
+    {
+     "addr": "9024649",
+     "lv": 10,
+     "fridge": true,
+     "rare": false
+    },
+    {
+     "addr": "5010169",
+     "lv": 10,
+     "fridge": true,
+     "rare": false
+    },
+    {
+     "addr": "9010203",
+     "lv": 10,
+     "fridge": true,
+     "rare": false
+    },
+    {
+     "addr": "1032222",
+     "lv": 10,
+     "fridge": true,
+     "rare": false
+    },
+    {
+     "addr": "2020707",
+     "lv": 10,
+     "fridge": false,
+     "rare": false
+    }
+   ]
+  },
+  {
+   "zh": "VIT",
+   "abbr": "VIT",
+   "en": "VIT",
+   "color": "#FF0000",
+   "element": false,
+   "addresses": [
+    {
+     "addr": "4032850",
+     "lv": 10,
+     "fridge": true,
+     "rare": false
+    },
+    {
+     "addr": "5130123",
+     "lv": 10,
+     "fridge": true,
+     "rare": false
+    }
+   ]
+  },
+  {
+   "zh": "AGI",
+   "abbr": "AGI",
+   "en": "AGI",
+   "color": "#FF0000",
+   "element": false,
+   "addresses": [
+    {
+     "addr": "4262222",
+     "lv": 10,
+     "fridge": true,
+     "rare": false
+    },
+    {
+     "addr": "1105050",
+     "lv": 10,
+     "fridge": true,
+     "rare": false
+    },
+    {
+     "addr": "1110033",
+     "lv": 10,
+     "fridge": true,
+     "rare": false
+    },
+    {
+     "addr": "7162029",
+     "lv": 10,
+     "fridge": false,
+     "rare": false
+    }
+   ]
+  },
+  {
+   "zh": "DEX",
+   "abbr": "DEX",
+   "en": "DEX",
+   "color": "#FF0000",
+   "element": false,
+   "addresses": [
+    {
+     "addr": "3111999",
+     "lv": 10,
+     "fridge": true,
+     "rare": false
+    },
+    {
+     "addr": "1160000",
+     "lv": 10,
+     "fridge": true,
+     "rare": false
+    },
+    {
+     "addr": "9090904",
+     "lv": 10,
+     "fridge": true,
+     "rare": false
+    },
+    {
+     "addr": "2020222",
+     "lv": 10,
+     "fridge": true,
+     "rare": false
+    },
+    {
+     "addr": "1010058",
+     "lv": 10,
+     "fridge": true,
+     "rare": false
+    },
+    {
+     "addr": "7110513",
+     "lv": 10,
+     "fridge": true,
+     "rare": false
+    },
+    {
+     "addr": "1074649",
+     "lv": 10,
+     "fridge": true,
+     "rare": false
+    },
+    {
+     "addr": "1010261",
+     "lv": 10,
+     "fridge": false,
+     "rare": false
+    },
+    {
+     "addr": "3030029",
+     "lv": 10,
+     "fridge": false,
+     "rare": false
+    },
+    {
+     "addr": "1020590",
+     "lv": 10,
+     "fridge": false,
+     "rare": false
+    },
+    {
+     "addr": "5010269",
+     "lv": 10,
+     "fridge": false,
+     "rare": false
+    },
+    {
+     "addr": "5010031",
+     "lv": 10,
+     "fridge": false,
+     "rare": false
+    },
+    {
+     "addr": "5155515",
+     "lv": 10,
+     "fridge": false,
+     "rare": false
+    },
+    {
+     "addr": "1010106",
+     "lv": 10,
+     "fridge": false,
+     "rare": false
+    },
+    {
+     "addr": "5010092",
+     "lv": 10,
+     "fridge": false,
+     "rare": false
+    }
+   ]
+  },
+  {
+   "zh": "對光增傷",
+   "abbr": "DtLight",
+   "en": "Damage to Light",
+   "color": "#8E7CC3",
+   "element": true,
+   "addresses": [
+    {
+     "addr": "2210105",
+     "lv": 10,
+     "fridge": true,
+     "rare": false
+    },
+    {
+     "addr": "1105050",
+     "lv": 10,
+     "fridge": true,
+     "rare": false
+    },
+    {
+     "addr": "2260333",
+     "lv": 10,
+     "fridge": false,
+     "rare": false
+    },
+    {
+     "addr": "3013605",
+     "lv": 9,
+     "fridge": false,
+     "rare": false
+    },
+    {
+     "addr": "1019696",
+     "lv": 9,
+     "fridge": false,
+     "rare": false
+    },
+    {
+     "addr": "1010403",
+     "lv": 8,
+     "fridge": false,
+     "rare": true
+    },
+    {
+     "addr": "1230700",
+     "lv": 8,
+     "fridge": false,
+     "rare": true
+    },
+    {
+     "addr": "6010857",
+     "lv": 9,
+     "fridge": false,
+     "rare": true
+    },
+    {
+     "addr": "3111999",
+     "lv": 9,
+     "fridge": false,
+     "rare": true
+    }
+   ]
+  },
+  {
+   "zh": "對暗增傷",
+   "abbr": "DtDark",
+   "en": "Damage to Dark",
+   "color": "#8E7CC3",
+   "element": true,
+   "addresses": [
+    {
+     "addr": "2210104",
+     "lv": 10,
+     "fridge": true,
+     "rare": false
+    },
+    {
+     "addr": "6116116",
+     "lv": 10,
+     "fridge": true,
+     "rare": false
+    },
+    {
+     "addr": "1190020",
+     "lv": 10,
+     "fridge": true,
+     "rare": false
+    },
+    {
+     "addr": "5010092",
+     "lv": 10,
+     "fridge": true,
+     "rare": false
+    },
+    {
+     "addr": "1118383",
+     "lv": 10,
+     "fridge": true,
+     "rare": false
+    },
+    {
+     "addr": "9090904",
+     "lv": 9,
+     "fridge": false,
+     "rare": false
+    },
+    {
+     "addr": "1091111",
+     "lv": 9,
+     "fridge": false,
+     "rare": false
+    },
+    {
+     "addr": "4010520",
+     "lv": 9,
+     "fridge": false,
+     "rare": true
+    },
+    {
+     "addr": "1230600",
+     "lv": 8,
+     "fridge": false,
+     "rare": true
+    }
+   ]
+  },
+  {
+   "zh": "對無增傷",
+   "abbr": "DtNeutral",
+   "en": "Damage to Neutral",
+   "color": "#8E7CC3",
+   "element": true,
+   "addresses": [
+    {
+     "addr": "2210102",
+     "lv": 10,
+     "fridge": true,
+     "rare": false
+    },
+    {
+     "addr": "2020303",
+     "lv": 10,
+     "fridge": false,
+     "rare": true
+    },
+    {
+     "addr": "4011103",
+     "lv": 9,
+     "fridge": false,
+     "rare": false
+    },
+    {
+     "addr": "1230500",
+     "lv": 9,
+     "fridge": false,
+     "rare": false
+    },
+    {
+     "addr": "53014126",
+     "lv": 9,
+     "fridge": false,
+     "rare": false
+    },
+    {
+     "addr": "6226226",
+     "lv": 8,
+     "fridge": false,
+     "rare": false
+    },
+    {
+     "addr": "1022318",
+     "lv": 8,
+     "fridge": false,
+     "rare": false
+    },
+    {
+     "addr": "3010095",
+     "lv": 8,
+     "fridge": false,
+     "rare": true
+    },
+    {
+     "addr": "51260510",
+     "lv": 8,
+     "fridge": false,
+     "rare": true
+    },
+    {
+     "addr": "9010150",
+     "lv": 8,
+     "fridge": false,
+     "rare": true
+    }
+   ]
+  },
+  {
+   "zh": "對火增傷",
+   "abbr": "DtFire",
+   "en": "Damage to Fire",
+   "color": "#8E7CC3",
+   "element": true,
+   "addresses": [
+    {
+     "addr": "2210106",
+     "lv": 10,
+     "fridge": true,
+     "rare": false
+    },
+    {
+     "addr": "6098888",
+     "lv": 10,
+     "fridge": true,
+     "rare": false
+    },
+    {
+     "addr": "1230200",
+     "lv": 10,
+     "fridge": true,
+     "rare": false
+    },
+    {
+     "addr": "2130777",
+     "lv": 10,
+     "fridge": false,
+     "rare": false
+    },
+    {
+     "addr": "1121212",
+     "lv": 9,
+     "fridge": false,
+     "rare": false
+    }
+   ]
+  },
+  {
+   "zh": "對地增傷",
+   "abbr": "DtEarth",
+   "en": "Damage to Earth",
+   "color": "#8E7CC3",
+   "element": true,
+   "addresses": [
+    {
+     "addr": "2210103",
+     "lv": 10,
+     "fridge": true,
+     "rare": false
+    },
+    {
+     "addr": "7100666",
+     "lv": 10,
+     "fridge": true,
+     "rare": false
+    },
+    {
+     "addr": "51185050",
+     "lv": 10,
+     "fridge": true,
+     "rare": false
+    },
+    {
+     "addr": "5010251",
+     "lv": 10,
+     "fridge": true,
+     "rare": false
+    },
+    {
+     "addr": "3150406",
+     "lv": 10,
+     "fridge": true,
+     "rare": false
+    },
+    {
+     "addr": "1011001",
+     "lv": 9,
+     "fridge": false,
+     "rare": false
+    },
+    {
+     "addr": "6020623",
+     "lv": 9,
+     "fridge": false,
+     "rare": false
+    },
+    {
+     "addr": "1230100",
+     "lv": 9,
+     "fridge": false,
+     "rare": false
+    },
+    {
+     "addr": "7243333",
+     "lv": 8,
+     "fridge": false,
+     "rare": false
+    },
+    {
+     "addr": "1011069",
+     "lv": 8,
+     "fridge": false,
+     "rare": false
+    }
+   ]
+  },
+  {
+   "zh": "對風增傷",
+   "abbr": "DtWind",
+   "en": "Damage to Wind",
+   "color": "#8E7CC3",
+   "element": true,
+   "addresses": [
+    {
+     "addr": "2210101",
+     "lv": 10,
+     "fridge": true,
+     "rare": false
+    },
+    {
+     "addr": "1028000",
+     "lv": 10,
+     "fridge": true,
+     "rare": false
+    },
+    {
+     "addr": "7257777",
+     "lv": 10,
+     "fridge": true,
+     "rare": false
+    },
+    {
+     "addr": "2020909",
+     "lv": 9,
+     "fridge": false,
+     "rare": false
+    },
+    {
+     "addr": "3149696",
+     "lv": 8,
+     "fridge": false,
+     "rare": false
+    },
+    {
+     "addr": "1230400",
+     "lv": 8,
+     "fridge": false,
+     "rare": false
+    }
+   ]
+  },
+  {
+   "zh": "對水增傷",
+   "abbr": "DtWater",
+   "en": "Damage to Water",
+   "color": "#8E7CC3",
+   "element": true,
+   "addresses": [
+    {
+     "addr": "2210100",
+     "lv": 10,
+     "fridge": true,
+     "rare": false
+    },
+    {
+     "addr": "7150029",
+     "lv": 10,
+     "fridge": true,
+     "rare": false
+    },
+    {
+     "addr": "5010546",
+     "lv": 10,
+     "fridge": true,
+     "rare": false
+    },
+    {
+     "addr": "3063101",
+     "lv": 9,
+     "fridge": false,
+     "rare": false
+    },
+    {
+     "addr": "1110007",
+     "lv": 9,
+     "fridge": false,
+     "rare": false
+    },
+    {
+     "addr": "1230300",
+     "lv": 8,
+     "fridge": false,
+     "rare": false
+    },
+    {
+     "addr": "1261515",
+     "lv": 7,
+     "fridge": false,
+     "rare": false
+    }
+   ]
+  },
+  {
+   "zh": "百分比屏障",
+   "abbr": "Fractional Barrier",
+   "en": "Fractional Barrier",
+   "color": "#666666",
+   "element": false,
+   "addresses": [
+    {
+     "addr": "1074649",
+     "lv": 10,
+     "fridge": true,
+     "rare": false
+    },
+    {
+     "addr": "1181800",
+     "lv": 10,
+     "fridge": true,
+     "rare": false
+    }
+   ]
+  },
+  {
+   "zh": "ATK",
+   "abbr": "ATK",
+   "en": "ATK",
+   "color": "#666666",
+   "element": false,
+   "addresses": [
+    {
+     "addr": "1119876",
+     "lv": 10,
+     "fridge": true,
+     "rare": false
+    },
+    {
+     "addr": "7170717",
+     "lv": 10,
+     "fridge": false,
+     "rare": false
+    },
+    {
+     "addr": "8010237",
+     "lv": 10,
+     "fridge": false,
+     "rare": false
+    },
+    {
+     "addr": "5010140",
+     "lv": 10,
+     "fridge": false,
+     "rare": false
+    },
+    {
+     "addr": "1080048",
+     "lv": 10,
+     "fridge": false,
+     "rare": false
+    },
+    {
+     "addr": "5010368",
+     "lv": 8,
+     "fridge": false,
+     "rare": false
+    }
+   ]
+  },
+  {
+   "zh": "MATK",
+   "abbr": "MATK",
+   "en": "MATK",
+   "color": "#666666",
+   "element": false,
+   "addresses": [
+    {
+     "addr": "2030666",
+     "lv": 10,
+     "fridge": true,
+     "rare": false
+    },
+    {
+     "addr": "4100702",
+     "lv": 10,
+     "fridge": false,
+     "rare": false
+    },
+    {
+     "addr": "6017351",
+     "lv": 10,
+     "fridge": false,
+     "rare": false
+    },
+    {
+     "addr": "1021684",
+     "lv": 9,
+     "fridge": false,
+     "rare": false
+    },
+    {
+     "addr": "5010187",
+     "lv": 8,
+     "fridge": false,
+     "rare": false
+    }
+   ]
+  },
+  {
+   "zh": "對暗抗性",
+   "abbr": "RtDark",
+   "en": "Dark Resistance",
+   "color": "#666666",
+   "element": false,
+   "addresses": [
+    {
+     "addr": "4184170",
+     "lv": 8,
+     "fridge": false,
+     "rare": false
+    }
+   ]
+  },
+  {
+   "zh": "對光抗性",
+   "abbr": "RtLight",
+   "en": "Light Resistance",
+   "color": "#666666",
+   "element": false,
+   "addresses": [
+    {
+     "addr": "3011858",
+     "lv": 8,
+     "fridge": false,
+     "rare": false
+    }
+   ]
+  },
+  {
+   "zh": "對地抗性",
+   "abbr": "RtEarth",
+   "en": "Earth Resistance",
+   "color": "#666666",
+   "element": false,
+   "addresses": [
+    {
+     "addr": "6150029",
+     "lv": 10,
+     "fridge": true,
+     "rare": false
+    }
+   ]
+  },
+  {
+   "zh": "迴避",
+   "abbr": "FLEE",
+   "en": "Flee",
+   "color": "#666666",
+   "element": false,
+   "addresses": [
+    {
+     "addr": "5180023",
+     "lv": 10,
+     "fridge": true,
+     "rare": false
+    }
+   ]
+  },
+  {
+   "zh": "命中",
+   "abbr": "HIT",
+   "en": "Accuracy",
+   "color": "#666666",
+   "element": false,
+   "addresses": [
+    {
+     "addr": "4261111",
+     "lv": 10,
+     "fridge": true,
+     "rare": false
+    }
+   ]
+  }
+ ]
+}
