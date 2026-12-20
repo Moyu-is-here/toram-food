@@ -219,7 +219,7 @@ async function showChallenge() {
     challengeScript = new Promise((resolve,reject) => {
       const script = document.createElement('script');
       script.src = 'https://challenges.cloudflare.com/turnstile/v0/api.js?render=explicit';
-      script.onload = () => window.turnstile.ready(resolve);
+      script.onload = () => resolve();  // 動態載入的 api.js 不能用 turnstile.ready()，onload 時就能 render
       script.onerror = reject;
       document.head.append(script);
     });
