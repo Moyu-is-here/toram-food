@@ -1,6 +1,6 @@
 {
  "updated": "2026-12-19",
- "generated_at": "2026-12-19T05:12:57Z",
+ "generated_at": "2026-12-25T09:08:56Z",
  "sheet_url": "https://docs.google.com/spreadsheets/d/19PP5EDQCUEXAHGPn_VQEm0bJ1xDj_F5_RUQwy0xBd_o/edit",
  "maintainers": "剎那SETSUNA、xox、日式醬油",
  "categories": [
@@ -519,9 +519,9 @@
      "rare": false
     },
     {
-     "addr": "2020606",
+     "addr": "5010126",
      "lv": 10,
-     "fridge": false,
+     "fridge": true,
      "rare": false
     },
     {
@@ -531,8 +531,8 @@
      "rare": false
     },
     {
-     "addr": "5010126",
-     "lv": 9,
+     "addr": "2020606",
+     "lv": 10,
      "fridge": false,
      "rare": false
     }
